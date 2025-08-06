@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server implementation that integrates Crawl4AI with Cursor AI, providing web scraping and crawling capabilities as tools for LLMs in Cursor Composer's agent mode.
 
+<a href="https://glama.ai/mcp/servers/@ritvij14/crawl4ai-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@ritvij14/crawl4ai-mcp/badge" alt="crawl4ai-mcp MCP server" />
+</a>
+
 ## System Requirements
 
 Python 3.10 or higher installed.
